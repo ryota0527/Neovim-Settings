@@ -5,6 +5,10 @@ return {
         vim.lsp.config('fortls', { 
             filetypes = { 'fortran' },
 
+            cmd = {
+                'fortls',
+                '--incremental_sync',
+            },
             settings = {
                 fortls = {
                     disable_diagnostics = false,
