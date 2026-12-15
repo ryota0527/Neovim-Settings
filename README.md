@@ -24,6 +24,10 @@ Installations of
 
 are required for full functionality of the configurations and plugins.
 
+## Plugins
+Some plugins will be installed with these setups.<br>
+Check lua/plugins/ for what plugins are introduced in this configuration.
+
 ## Keybindings
 
 - `<leader>` : space
