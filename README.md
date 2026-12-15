@@ -74,5 +74,18 @@ are required for full functionality of the configurations and plugins.
 - `<leader>ff` : find_files
 - `<leader>fg` : git_files
 - `<leader>fb` : buffers
-- `<leader>fs` : grep_string
+- `<leader>ft` : grep_string
 - `<leader>fn` : live_grep
+- `<leader>fs` : lsp_document_symbols
+- `<leader>fS` : lsp_workspace_symbols
+- `q` : close telescope window
+
+#### luasnip
+- `<C-j>` : expand snippet after the cursor
+- `<C-k>` : expand snippet before the cursor
+
+#### dial
+- `<C-a>` : increment
+- `<C-x>` : decrement
+- `g<C-a>` : increment sequentially
+- `g<C-x>` : decrement sequentially  
