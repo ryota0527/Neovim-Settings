@@ -103,6 +103,33 @@ return {
                     mode = "n"
                 },
 
+                ["<S-s>"] = {
+                    function()
+                        local entry = oil.get_cursor_entry()
+
+                        if not entry then
+                            return
+                        end
+
+                        if is_directory(entry) then
+                            enter_dir(entry)
+                            return
+                        end
+
+                        local path = oil.get_current_dir() .. entry.name
+                        local right_win = get_rightmost_win()
+
+                        if not path or not right_win then
+                            return
+                        end
+
+                        vim.api.nvim_set_current_win(right_win)
+                        vim.cmd("edit " .. vim.fn.fnameescape(path))
+
+                    end,
+                    mode = "n"
+                },
+
                 ["<C-s>"] = {
                     function()
                         local entry = oil.get_cursor_entry()
