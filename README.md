@@ -31,8 +31,8 @@ are required for full functionality of the configurations and plugins.
 - `<A- h / j / k / l>` : move 10 rows or columns (visual, normal)
 - `gh` : ^ (normal, visual)
 - `gl` : $ (normal, visual)
-- `<Tab>` : add indent (normal, visual, insert)
-- `<S-Tab>` : remove indent (normal, visual, insert)
+- `<Tab>` : add indent (visual, insert)
+- `<S-Tab>` : remove indent (visual, insert)
 - `<right>` : move the boundary of the window right (normal)
 - `<left>` : move the boundary of the window left (normal)
 - `<up>` : move the boundary of the window upward (normal)
@@ -48,12 +48,14 @@ are required for full functionality of the configurations and plugins.
 #### oil
 - `<CR>` : open the selected file (vertical split)
 - `<C-s>` : open the selected file (horizontal split)
+- `<S-s>` : open the selected file and close the current window (buffer is kept)
 - `<leader>p` : preview
 - `q` : close oil
 
 #### barbar
-- `<leader>` + Tab : move to the next buffer (normal)
-- `<leader>` + Shift + Tab : move to the previous buffer (normal)
+- `<Tab>` : move to the next buffer (normal)
+- `<S-Tab>` : move to the previous buffer (normal)
+- `x` : close buffer (normal)
 
 #### Lazygit
 - `<leader>g` : launch lazygit (normal)

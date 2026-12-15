@@ -47,16 +47,31 @@ return {
 
     keys = {
         {
-            '<leader><Tab>',
-            '<cmd>BufferNext<CR>',
+            '<Tab>',
+            function()
+                if vim.bo.filetype ~= "oil" then
+                    vim.cmd("BufferNext")
+                end
+            end,
+            mode = "n",
         },
         {
-            '<leader><S-Tab>',
-            '<cmd>BufferPrevious<CR>',
+            '<S-Tab>',
+            function()
+                if vim.bo.filetype ~= "oil" then
+                    vim.cmd("BufferPrevious")
+                end
+            end,
+            mode = "n",
         },
         {
-            "<leader>x",
-            "<cmd>BufferClose<CR>",
+            'x',
+            function()
+                if vim.bo.filetype ~= "oil" then
+                    vim.cmd("BufferClose")
+                end
+            end,
+            mode = "n",
         }
     },
 }
