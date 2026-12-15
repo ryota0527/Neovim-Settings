@@ -37,16 +37,6 @@ return {
                 return
             end
 
-            local oil_win = vim.api.nvim_get_current_win()
-
-            vim.cmd("topleft 25vsplit")
-            vim.api.nvim_win_close(oil_win, true)
-
-            local new_oil_win = vim.api.nvim_get_current_win()
-
-            vim.api.nvim_win_set_width(new_oil_win, 25)
-            vim.wo[new_oil_win].winfixwidth = true
-
             oil.open(dir)
 
             vim.opt_local.number = false
