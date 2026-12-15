@@ -22,6 +22,7 @@ return {
 
                 indent = {
                     enable = true,
+                    disable = { "fortran" },
                 },
             })
 

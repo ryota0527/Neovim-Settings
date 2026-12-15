@@ -4,6 +4,9 @@ vim.g.mapleader = " "
 -- set tabline
 vim.opt.showtabline = 2
 
+-- default indent
+vim.cmd("filetype plugin indent on")
+
 -- activete lazy
 vim.opt.rtp:prepend("~/.local/share/nvim/lazy/lazy.nvim")
 
