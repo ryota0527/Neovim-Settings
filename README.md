@@ -76,10 +76,10 @@ Check lua/plugins/ for what plugins are introduced in this configuration.
 
 #### telescope
 - `<leader>ff` : find_files
-- `<leader>fg` : git_files
+- `<leader>fl` : live_grep
 - `<leader>fb` : buffers
 - `<leader>ft` : grep_string
-- `<leader>fn` : live_grep
+- `<leader>fg` : git_files
 - `<leader>fs` : lsp_document_symbols
 - `<leader>fS` : lsp_workspace_symbols
 - `q` : close telescope window

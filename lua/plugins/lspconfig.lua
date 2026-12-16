@@ -2,17 +2,10 @@ return {
     "neovim/nvim-lspconfig",
 
     config = function()
-        vim.lsp.config('fortls', { 
+        vim.lsp.config('fortls', {
             filetypes = { 'fortran' },
-
             cmd = {
                 'fortls',
-                '--incremental_sync',
-            },
-            settings = {
-                fortls = {
-                    disable_diagnostics = false,
-                },
             },
         })
 
