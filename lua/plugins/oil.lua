@@ -113,9 +113,13 @@ return {
                             return
                         end
 
-                        vim.api.nvim_set_current_win(right_win)
-                        vim.cmd("edit " .. vim.fn.fnameescape(path))
-
+                        if vim.bo.filetype ~= "oil" then
+                            vim.api.nvim_set_current_win(right_win)
+                            vim.cmd("edit " .. vim.fn.fnameescape(path))
+                        else
+                            vim.api.nvim_set_current_win(right_win)
+                            vim.cmd("belowright vsplit " .. path)
+                        end
                     end,
                     mode = "n"
                 },
